@@ -13,7 +13,7 @@ try {
   await client.query(await fs.readFile("db/seed.sql", "utf8"));
   console.log("AssetFlow database is ready.");
 } catch (error) {
-  console.error(Database setup failed: ${error.message});
+  console.error(`Database setup failed: ${error.message}`);
   process.exitCode = 1;
 } finally {
   await client.end();
