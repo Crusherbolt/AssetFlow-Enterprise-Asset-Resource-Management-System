@@ -5,6 +5,14 @@ export const seed = {
     { id: 3, name: "Field Ops (East)", head: "Sana Iqbal", parent: "Field Ops", status: "Inactive" },
   ],
   employees: ["Priya Shah", "Arjun Nair", "Aditi Rao", "Rohan Mehta", "Sana Iqbal"],
+  employeeDirectory: [
+    { id: 1, userId: 1, name: "System Admin", email: "admin@assetflow.com", department: "Engineering", role: "Admin" },
+    { id: 2, userId: 2, name: "Priya Shah", email: "priya@assetflow.local", department: "Engineering", role: "Employee" },
+    { id: 3, name: "Arjun Nair", email: "arjun@assetflow.local", department: "Engineering", role: "Employee" },
+    { id: 4, userId: 3, name: "Aditi Rao", email: "aditi@assetflow.local", department: "Engineering", role: "Department Head" },
+    { id: 5, userId: 4, name: "Rohan Mehta", email: "rohan@assetflow.local", department: "Facilities", role: "Asset Manager" },
+    { id: 6, name: "Sana Iqbal", email: "sana@assetflow.local", department: "Field Ops (East)", role: "Employee" },
+  ],
   categories: ["Electronics", "Furniture", "Machinery", "Vehicles"],
   assets: [
     { id: 1, tag: "AF-0114", name: "Dell Latitude 7440", category: "Electronics", status: "Allocated", location: "Bengaluru", assignedTo: "Priya Shah", department: "Engineering", condition: "Good", serial: "DL7440-1092", utilization: 88 },
