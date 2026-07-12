@@ -1,6 +1,7 @@
 import "dotenv/config";
 import express from "express";
 import pg from "pg";
+import { router } from './routes/auth.js';
 
 const app = express();
 const db = new pg.Pool({ connectionString: process.env.DATABASE_URL });

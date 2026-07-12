@@ -7,6 +7,10 @@ INSERT INTO employees (name, email, department_id) VALUES
   ('Aditi Rao', 'aditi@assetflow.local', 1), ('Rohan Mehta', 'rohan@assetflow.local', 2),
   ('Sana Iqbal', 'sana@assetflow.local', 3) ON CONFLICT (email) DO NOTHING;
 
+INSERT INTO categories (name) VALUES
+  ('Electronics'), ('Furniture'), ('Machinery'), ('Vehicles')
+ON CONFLICT (name) DO NOTHING;
+
 INSERT INTO assets (tag, name, category, status, location, assigned_to, department, condition, serial, utilization) VALUES
   ('AF-0114', 'Dell Latitude 7440', 'Electronics', 'Allocated', 'Bengaluru', 'Priya Shah', 'Engineering', 'Good', 'DL7440-1092', 88),
   ('AF-0062', 'Epson Projector', 'Electronics', 'Maintenance', 'HQ Floor 2', NULL, 'Facilities', 'Fair', 'EP-44190', 72),
