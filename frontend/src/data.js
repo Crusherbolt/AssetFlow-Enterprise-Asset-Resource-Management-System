@@ -5,6 +5,7 @@ export const seed = {
     { id: 3, name: "Field Ops (East)", head: "Sana Iqbal", parent: "Field Ops", status: "Inactive" },
   ],
   employees: ["Priya Shah", "Arjun Nair", "Aditi Rao", "Rohan Mehta", "Sana Iqbal"],
+  categories: ["Electronics", "Furniture", "Machinery", "Vehicles"],
   assets: [
     { id: 1, tag: "AF-0114", name: "Dell Latitude 7440", category: "Electronics", status: "Allocated", location: "Bengaluru", assignedTo: "Priya Shah", department: "Engineering", condition: "Good", serial: "DL7440-1092", utilization: 88 },
     { id: 2, tag: "AF-0062", name: "Epson Projector", category: "Electronics", status: "Maintenance", location: "HQ Floor 2", assignedTo: "", department: "Facilities", condition: "Fair", serial: "EP-44190", utilization: 72 },
