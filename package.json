@@ -1,0 +1,14 @@
+{
+  "name": "assetflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "build": "npm run build --workspace frontend",
+    "db:setup": "npm run db:setup --workspace backend",
+    "dev:api": "npm run dev --workspace backend",
+    "dev:web": "npm run dev --workspace frontend"
+  }
+}
