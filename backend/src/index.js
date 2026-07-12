@@ -1,7 +1,8 @@
-import "dotenv/config";
+import { config } from "dotenv";
 import express from "express";
 import pg from "pg";
-import { router } from './routes/auth.js';
+
+config({ path: ".env.local" });
 
 const app = express();
 const db = new pg.Pool({ connectionString: process.env.DATABASE_URL });
