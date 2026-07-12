@@ -201,6 +201,14 @@ td strong { color: var(--text); }
 .stack-form .primary { justify-self: start; }
 .step { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: var(--mint-dark); color: var(--mint); font-weight: 850; }
 .success, .error { display: flex; align-items: center; gap: 8px; padding: 11px 13px; border: 1px solid #315b47; border-radius: 8px; background: #153326; color: var(--mint); font-size: 11px; }
+<<<<<<< HEAD
+=======
+
+.toast { position: fixed; right: 18px; bottom: 18px; z-index: 40; display: flex; align-items: center; gap: 10px; max-width: min(420px, calc(100vw - 36px)); padding: 12px 12px 12px 14px; border: 1px solid #315b47; border-radius: 12px; background: #153326; color: var(--text); box-shadow: var(--shadow-dashboard); }
+.toast > svg { flex: 0 0 auto; color: var(--mint); }
+.toast span { min-width: 0; font-size: 13px; font-weight: 700; line-height: 1.4; }
+.toast .icon { width: 30px; height: 30px; margin-left: 4px; border-color: #ffffff1c; background: #ffffff0d; }
+>>>>>>> cfb4bdaf51559d1899c8f306973356d6c37534ab
 .error { border-color: #673f3f; background: #371f1f; color: var(--red); }
 
 /* Dashboard */
@@ -323,7 +331,10 @@ td strong { color: var(--text); }
   .metrics-grid { grid-template-columns: 1fr; }.metric { min-height: 98px; }.auth-card { width: calc(100% - 28px); }
   .welcome h2 { font-size: 30px; }.notification-list article > button { display: none; }
 }
+<<<<<<< HEAD
 
+=======
+>>>>>>> cfb4bdaf51559d1899c8f306973356d6c37534ab
 /* Production interaction layer */
 .secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-2); color: #c5ccc8; font-size: 11px; font-weight: 800; }
 .secondary:hover:not(:disabled) { border-color: #3b4a42; background: var(--surface-3); }
@@ -374,6 +385,7 @@ td strong { color: var(--text); }
   .asset-overview dl { grid-template-columns: 1fr; }
   .modal { max-height: calc(100vh - 28px); overflow-y: auto; padding: 20px; }
 }
+<<<<<<< HEAD
 
 /* Theme and analytics */
 .theme-toggle { display: grid; place-items: center; flex: 0 0 auto; width: 38px; height: 38px; padding: 0; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--text); }
@@ -605,3 +617,5 @@ html { scroll-behavior: smooth; }
   .workspace > header .sync-state { display: none; }
   .workspace > header { gap: 9px; }
 }
+=======
+>>>>>>> cfb4bdaf51559d1899c8f306973356d6c37534ab
