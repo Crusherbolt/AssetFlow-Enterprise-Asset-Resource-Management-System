@@ -3,9 +3,21 @@ INSERT INTO departments (name, head, parent, status) VALUES
   ('Field Ops (East)', 'Sana Iqbal', 'Field Ops', 'Inactive') ON CONFLICT (name) DO NOTHING;
 
 INSERT INTO employees (name, email, department_id) VALUES
+  ('System Admin', 'admin@assetflow.com', 1),
   ('Priya Shah', 'priya@assetflow.local', 1), ('Arjun Nair', 'arjun@assetflow.local', 1),
   ('Aditi Rao', 'aditi@assetflow.local', 1), ('Rohan Mehta', 'rohan@assetflow.local', 2),
   ('Sana Iqbal', 'sana@assetflow.local', 3) ON CONFLICT (email) DO NOTHING;
+
+INSERT INTO users (employee_id, email, password_hash, role)
+SELECT employee.id, account.email, crypt(account.password, gen_salt('bf')), account.role
+FROM (VALUES
+  ('admin@assetflow.com', 'AssetFlow#2026', 'Admin'),
+  ('priya@assetflow.local', 'Employee#2026', 'Employee'),
+  ('aditi@assetflow.local', 'Employee#2026', 'Department Head'),
+  ('rohan@assetflow.local', 'Employee#2026', 'Asset Manager')
+) AS account(email, password, role)
+JOIN employees employee ON employee.email = account.email
+ON CONFLICT (email) DO NOTHING;
 
 INSERT INTO categories (name) VALUES
   ('Electronics'), ('Furniture'), ('Machinery'), ('Vehicles')
